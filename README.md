@@ -25,6 +25,7 @@ Tools: Git, GitHub, LeetHub
 | [0031-next-permutation](https://github.com/avinashbharti3007-ctrl/DSA/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/avinashbharti3007-ctrl/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0048-rotate-image](https://github.com/avinashbharti3007-ctrl/DSA/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/avinash2005bharti/DSA-Problems-LEETCODE-/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/avinashbharti3007-ctrl/DSA/tree/master/0063-unique-paths-ii) |
 | [0073-set-matrix-zeroes](https://github.com/avinashbharti3007-ctrl/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/avinashbharti3007-ctrl/DSA/tree/master/0074-search-a-2d-matrix) |
@@ -379,6 +380,7 @@ Tools: Git, GitHub, LeetHub
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/avinashbharti3007-ctrl/DSA/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/avinash2005bharti/DSA-Problems-LEETCODE-/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/avinashbharti3007-ctrl/DSA/tree/master/0063-unique-paths-ii) |
 | [0073-set-matrix-zeroes](https://github.com/avinashbharti3007-ctrl/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/avinashbharti3007-ctrl/DSA/tree/master/0074-search-a-2d-matrix) |
@@ -457,6 +459,7 @@ Tools: Git, GitHub, LeetHub
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/avinash2005bharti/DSA-Problems-LEETCODE-/tree/master/0054-spiral-matrix) |
 | [0412-fizz-buzz](https://github.com/avinashbharti3007-ctrl/DSA/tree/master/0412-fizz-buzz) |
 | [0867-transpose-matrix](https://github.com/avinashbharti3007-ctrl/DSA/tree/master/0867-transpose-matrix) |
 | [0874-walking-robot-simulation](https://github.com/avinashbharti3007-ctrl/DSA/tree/master/0874-walking-robot-simulation) |
