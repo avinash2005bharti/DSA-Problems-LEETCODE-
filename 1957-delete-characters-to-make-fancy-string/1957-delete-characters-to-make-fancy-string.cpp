@@ -2,25 +2,16 @@ class Solution {
 public:
     string makeFancyString(string s) {
         string t;
-        stack<char> st;
         int cnt = 0;
 
-        for(int i = 0; i < s.length(); i++) {
-
-            char curr = s[i];
-
-            if(st.empty() || st.top() != curr) {
+        for(int i = 0; i < s.size(); i++) {
+            if(i > 0 && s[i] == s[i-1])
+                cnt++;
+            else
                 cnt = 1;
-                st.push(curr);
-                t.push_back(curr);
-            }
-            else {
-                if(cnt < 2) {
-                    cnt++;
-                    st.push(curr);
-                    t.push_back(curr);
-                }
-            }
+
+            if(cnt <= 2)
+                t.push_back(s[i]);
         }
 
         return t;
