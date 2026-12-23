@@ -14,12 +14,16 @@ public:
             if(c=='D') mp[c]=500;
             if(c=='M') mp[c]=1000;
         }
-        for(int i=0;i<n;i++){
-           if( mp.find(s[i])!=mp.end()){
-                if(mp[s[i]]<mp[s[i+1]]) num -=mp[s[i]];
-                else num += mp[s[i]];
+         for(int i = 0; i < n; i++) {
+
+            if(i < n-1 && mp[s[i]] < mp[s[i+1]]) {
+                num -= mp[s[i]];
+            }
+            else {
+                num += mp[s[i]];
             }
         }
+
         return num;
     }
 };
