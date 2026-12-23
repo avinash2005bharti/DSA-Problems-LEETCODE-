@@ -280,6 +280,7 @@ Tools: Git, GitHub, LeetHub
 | [0696-count-binary-substrings](https://github.com/avinashbharti3007-ctrl/DSA/tree/master/0696-count-binary-substrings) |
 | [0709-to-lower-case](https://github.com/avinashbharti3007-ctrl/DSA/tree/master/0709-to-lower-case) |
 | [0761-special-binary-string](https://github.com/avinashbharti3007-ctrl/DSA/tree/master/0761-special-binary-string) |
+| [0796-rotate-string](https://github.com/avinash2005bharti/DSA-Problems-LEETCODE-/tree/master/0796-rotate-string) |
 | [0944-delete-columns-to-make-sorted](https://github.com/avinashbharti3007-ctrl/DSA/tree/master/0944-delete-columns-to-make-sorted) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/avinashbharti3007-ctrl/DSA/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1189-maximum-number-of-balloons](https://github.com/avinashbharti3007-ctrl/DSA/tree/master/1189-maximum-number-of-balloons) |
@@ -494,6 +495,7 @@ Tools: Git, GitHub, LeetHub
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/avinashbharti3007-ctrl/DSA/tree/master/0459-repeated-substring-pattern) |
+| [0796-rotate-string](https://github.com/avinash2005bharti/DSA-Problems-LEETCODE-/tree/master/0796-rotate-string) |
 | [3474-lexicographically-smallest-generated-string](https://github.com/avinashbharti3007-ctrl/DSA/tree/master/3474-lexicographically-smallest-generated-string) |
 ## Divide and Conquer
 |  |
