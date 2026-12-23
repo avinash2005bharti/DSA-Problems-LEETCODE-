@@ -1,27 +1,25 @@
 class Solution {
 public:
-    int value(char c) {
-        if (c == 'I') return 1;
-        if (c == 'V') return 5;
-        if (c == 'X') return 10;
-        if (c == 'L') return 50;
-        if (c == 'C') return 100;
-        if (c == 'D') return 500;
-        if (c == 'M') return 1000;
-        return 0;
-    }
-
     int romanToInt(string s) {
-        int sum = 0;
         int n = s.length();
-
-        for (int i = 0; i < n; i++) {
-            if (i + 1 < n && value(s[i]) < value(s[i + 1])) {
-                sum -= value(s[i]);
-            } else {
-                sum += value(s[i]);
+        if(n==0) return 0;
+        int num = 0;
+        unordered_map<char,int>mp;
+        for(char c : s){
+            if(c=='I') mp[c]=1;
+            if(c=='V') mp[c]=5;
+            if(c=='X') mp[c]=10;
+            if(c=='L') mp[c]=50;
+            if(c=='C') mp[c]=100;
+            if(c=='D') mp[c]=500;
+            if(c=='M') mp[c]=1000;
+        }
+        for(int i=0;i<n;i++){
+           if( mp.find(s[i])!=mp.end()){
+                if(mp[s[i]]<mp[s[i+1]]) num -=mp[s[i]];
+                else num += mp[s[i]];
             }
         }
-        return sum;
+        return num;
     }
 };
