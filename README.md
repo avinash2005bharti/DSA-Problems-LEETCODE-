@@ -740,4 +740,8 @@ Tools: Git, GitHub, LeetHub
 | ------- |
 | [0062-unique-paths](https://github.com/avinashbharti3007-ctrl/DSA/tree/master/0062-unique-paths) |
 | [3312-sorted-gcd-pair-queries](https://github.com/avinashbharti3007-ctrl/DSA/tree/master/3312-sorted-gcd-pair-queries) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/avinash2005bharti/DSA-Problems-LEETCODE-/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
